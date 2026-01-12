@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harbor Light Community Center</title>
+    <style>
+        /* Replacement for deprecated <font> tag */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Replacement for deprecated <center> tag */
+        .center-and-space-content {
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav ul {
+            background-color: #f4f4f4;
+            padding: 10px;
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        section {
+            padding: 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        footer a {
+            color: #ffcc00;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="center-and-space-content">
+            <img src="https://edube.org/uploads/media/default/0001/04/logo.jpg" 
+                 alt="Harbor Light Community Center Logo">
+            <h1>Welcome to Harbor Light Community Center</h1>
+        </div>
+    </header>
+    
+    <nav role="navigation">
+        <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#events">Join Our Events</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <div class="banner">
+        <img src="https://edube.org/uploads/media/default/0001/04/decorative-banner.jpg" 
+             alt="" 
+             aria-hidden="true">
+    </div>
+
+    <main>
+        <section id="about">
+            <h2>About Us</h2>
+            <p>The Harbor Light Community Center has been at the heart of our community for over 30 years, offering a wide range of services and programs designed to support and enrich the lives of our residents.</p>
+            <img src="https://edube.org/uploads/media/default/0001/04/community-center.jpg" 
+                 alt="Harbor Light Community Center People">
+        </section>
+
+        <section id="services">
+            <h2>Our Services</h2>
+            <p>From educational workshops and sports leagues to wellness programs and art classes, our services are tailored to meet the diverse needs of our community members.</p>
+        </section>
+
+        <section id="events" itemscope itemtype="http://schema.org/Event">
+            <h2 itemprop="name">Join Our Events</h2>
+            <p itemprop="description">Our community center is a hub of activity, hosting events throughout the year. Don't miss our annual summer festival for fun, food, and festivities for all ages.</p>
+            
+            <p>
+                <strong>Annual Summer Festival</strong><br>
+                Starts: <time itemprop="startDate" datetime="2050-07-20">July 20, 2050</time>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Have questions or want to get involved? Email us at: 
+               <a href="mailto:info@harborlight.com">info@harborlight.com</a>
+            </p>
+        </section>
+        <p>&copy; 2050 Harbor Light Community Center</p>
+    </footer>
+
+</body>
+</html>
